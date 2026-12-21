@@ -1,0 +1,17 @@
+[package]
+name = "omnigraph-b1-repro"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# Standalone: not a member of the Omnigraph workspace. Builds upstream main from the clean clone
+# at ../../../omnigraph-specular-src, with the engine's failpoints, to reproduce B1
+# (../issues/B1-branch-delete-tombstone-effects-none.md).
+[workspace]
+
+[dependencies]
+omnigraph-engine = { path = "../../../omnigraph-specular-src/crates/omnigraph", features = ["failpoints"] }
+tokio = { version = "1.53.3", features = ["rt-multi-thread", "macros", "time", "process"] }
+
+[dev-dependencies]
+tempfile = "3"

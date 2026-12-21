@@ -1,0 +1,9 @@
+node Elem {
+  k: I64 @key
+  b: String
+}
+
+node Reg {
+  k: I32 @key
+  v: String
+}

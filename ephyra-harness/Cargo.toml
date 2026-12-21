@@ -1,0 +1,24 @@
+[package]
+name = "omnigraph-ephyra-harness"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# Standalone: not a member of the Omnigraph workspace, so it changes none of its manifests.
+[workspace]
+exclude = ["core"]
+
+[dev-dependencies]
+ephyra = "0.0.1"
+omnigraph-storage = { path = "../crates/omnigraph-storage", features = ["dst", "test-util"] }
+object_store = { version = "0.14.2", default-features = false, features = ["aws", "azure", "gcp", "fs"] }
+tokio = { version = "1.53.3", features = ["rt-multi-thread", "macros", "time", "sync"] }
+futures = "0.3"
+
+[profile.dev]
+debug-assertions = true
+overflow-checks = true
+
+[profile.release]
+debug-assertions = true
+overflow-checks = true

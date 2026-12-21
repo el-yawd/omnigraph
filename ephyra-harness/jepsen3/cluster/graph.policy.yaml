@@ -1,0 +1,24 @@
+version: 1
+groups:
+  permitted: ["act-jep"]
+rules:
+  - id: permit-data
+    allow:
+      actors: { group: permitted }
+      actions: [read, change, export, maintain]
+      branch_scope: any
+  - id: permit-branch-two-sided
+    allow:
+      actors: { group: permitted }
+      actions: [branch_create, branch_merge]
+      branch_scope: any
+      target_branch_scope: any
+  - id: permit-branch-target
+    allow:
+      actors: { group: permitted }
+      actions: [branch_delete, branch_claim]
+      target_branch_scope: any
+  - id: permit-reclaim
+    allow:
+      actors: { group: permitted }
+      actions: [reclaim]

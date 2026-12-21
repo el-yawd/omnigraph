@@ -1,0 +1,4 @@
+# lbug's prebuilt archive bundles zstd and lz4; hide those symbols so they cannot
+# collide with the Rust crates Lance links.
+[env]
+LBUG_LOCALIZE_BUNDLED_SYMBOLS = "1"

@@ -1,0 +1,8 @@
+version: 1
+graphs:
+  g:
+    schema: ./regs.pg
+policies:
+  graph-access:
+    file: graph.policy.yaml
+    applies_to: [g]

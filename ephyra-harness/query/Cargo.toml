@@ -1,0 +1,22 @@
+[package]
+name = "omnigraph-ephyra-query-harness"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# Standalone: not a member of the Omnigraph workspace.
+[workspace]
+
+[dev-dependencies]
+ephyra = "0.0.1"
+omnigraph-engine = { path = "../../crates/omnigraph", features = ["test-util"] }
+omnigraph-compiler = { path = "../../crates/omnigraph-compiler" }
+omnigraph-reference-engine = { path = "../../crates/omnigraph-reference-engine" }
+serde_json = "1"
+# Second oracle: LadybugDB (a Kuzu fork), Cypher.
+lbug = "0.23.1"
+tokio = { version = "1.53.3", features = ["rt-multi-thread", "macros", "time", "sync"] }
+
+[profile.dev]
+debug-assertions = true
+overflow-checks = true

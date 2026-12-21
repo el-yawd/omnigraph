@@ -1,0 +1,31 @@
+# issue: none
+# notes: Contract read:1 says "a single hop returns one row for each edge". The traversal doc says an
+# notes: unbound traversal has set semantics for endpoint pairs. Two parallel a->b edges: this case
+# notes: asserts the contract's reading and fails today (2 rows, v1 agrees), so the engine follows the doc.
+
+--- runner
+timeout_ms: 10000
+environments:
+  - target: omnigraph-engine
+    storage: local-filesystem
+
+--- schema
+node Person { name: String @key }
+edge Knows: Person -> Person { w: I64? }
+
+--- seed
+{"type":"Person","data":{"name":"a"}}
+{"type":"Person","data":{"name":"b"}}
+{"edge":"Knows","from":"a","to":"b","data":{"w":1}}
+{"edge":"Knows","from":"a","to":"b","data":{"w":2}}
+
+--- query
+query one_hop() { match { $p: Person  $p knows $f } return { $p.name, $f.name } }
+
+--- expect unordered
+{"p.name":"a","f.name":"b"}
+{"p.name":"a","f.name":"b"}
+
+--- expect shape
+p.name: String
+f.name: String

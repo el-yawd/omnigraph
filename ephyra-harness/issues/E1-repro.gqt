@@ -1,0 +1,50 @@
+# issue: none
+# notes: b fast-forwards to main. Merging b back into main brings nothing new,
+# notes: so it should be already_up_to_date and publish no commit.
+
+--- runner
+timeout_ms: 10000
+environments:
+  - target: omnigraph-engine
+    storage: local-filesystem
+
+--- schema
+node Person {
+    name: String @key
+    age: I32
+}
+
+--- seed
+{"type":"Person","data":{"name":"a","age":1}}
+
+--- mutate
+branch create b
+
+--- expect ok
+
+--- mutate
+query main_sets_a() {
+    update Person set { age: 0 } where name = "a"
+}
+
+--- expect affected: nodes=1 edges=0
+
+--- mutate
+branch merge main into b
+
+--- expect outcome: fast_forward
+
+--- mutate
+branch merge b into main
+
+--- expect outcome: already_up_to_date
+
+--- query
+query main_rows() { match { $p: Person } return { $p.name, $p.age } }
+
+--- expect unordered
+{"p.name":"a","p.age":0}
+
+--- expect shape
+p.name: String
+p.age: I32

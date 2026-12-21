@@ -1,0 +1,9 @@
+version: 1
+groups:
+  permitted: ["act-jep"]
+rules:
+  - id: permit-data
+    allow:
+      actors: { group: permitted }
+      actions: [read, change, export]
+      branch_scope: any

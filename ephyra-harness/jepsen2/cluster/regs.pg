@@ -1,0 +1,4 @@
+node Reg {
+  k: I32 @key
+  v: [I64]?
+}
