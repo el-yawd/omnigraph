@@ -1,0 +1,19 @@
+
+running 1 test
+reader, at the first retired row: [{"p.name":"alice"}]
+reader, after bob was acknowledged: [{"p.name":"alice"}]
+reader, after both deletes: [{"p.name":"alice"},{"p.name":"bob"}]
+
+thread 'overlapping_deletes_do_not_hide_an_acknowledged_write' (1115509) panicked at tests/held_hint.rs:291:5:
+read:2: an acknowledged write is missing from a later read
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test overlapping_deletes_do_not_hide_an_acknowledged_write ... FAILED
+
+failures:
+
+failures:
+    overlapping_deletes_do_not_hide_an_acknowledged_write
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.68s
+
+exit 101

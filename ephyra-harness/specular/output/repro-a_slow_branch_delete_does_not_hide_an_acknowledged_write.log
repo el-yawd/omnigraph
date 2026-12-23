@@ -1,0 +1,18 @@
+
+running 1 test
+durable, from a new handle: [{"p.name":"bob"}]
+reader's next read:         []
+
+thread 'a_slow_branch_delete_does_not_hide_an_acknowledged_write' (1115410) panicked at tests/s1.rs:69:5:
+read:2: the acknowledged write is missing
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test a_slow_branch_delete_does_not_hide_an_acknowledged_write ... FAILED
+
+failures:
+
+failures:
+    a_slow_branch_delete_does_not_hide_an_acknowledged_write
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.28s
+
+exit 101

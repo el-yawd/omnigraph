@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/home/yawd/.local/share/mise/installs/java/26.0.1/bin/java",
+    "-Xmx1g",
+    "-cp",
+    "/home/yawd/.cache/specular-lite/tla2tools-1.8.0.jar:/home/yawd/.cache/specular-lite/CommunityModules-202505152026.jar",
+    "tla2sany.SANY",
+    "MCHint.tla"
+  ],
+  "cwd": "/home/yawd/Projects/omnigraph/ephyra-harness/specular/model",
+  "started_at": "2026-12-23T04:07:23.793128+00:00",
+  "pid": 1019202,
+  "exit_code": 0,
+  "finished_at": "2026-12-23T04:07:24.428998+00:00"
+}

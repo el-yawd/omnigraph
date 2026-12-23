@@ -1,0 +1,249 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Warning: Please run the Java VM, which executes TLC with a throughput optimized garbage collector, by passing the "-XX:+UseParallelGC" property.
+(Use the -nowarning option to disable this warning.)
+Running breadth-first search Model-Checking with fp 107 and seed 2925040588579269246 with 2 workers on 12 cores with 900MB heap and 64MB offheap memory [pid: 1021625] (Linux 7.3.9-1-cachyos amd64, Oracle Corporation 26.0.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file /home/yawd/Projects/omnigraph/ephyra-harness/specular/model/ReleaseHandshake.tla
+Parsing file /tmp/tlc-6229688626770121546/Naturals.tla (jar:file:/home/yawd/.cache/specular-lite/tla2tools-1.8.0.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-6229688626770121546/FiniteSets.tla (jar:file:/home/yawd/.cache/specular-lite/tla2tools-1.8.0.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-6229688626770121546/_JsonTrace.tla (jar:file:/home/yawd/.cache/specular-lite/tla2tools-1.8.0.jar!/tla2sany/StandardModules/_JsonTrace.tla)
+Parsing file /tmp/tlc-6229688626770121546/_TLCTrace.tla (jar:file:/home/yawd/.cache/specular-lite/tla2tools-1.8.0.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file /tmp/tlc-6229688626770121546/Sequences.tla (jar:file:/home/yawd/.cache/specular-lite/tla2tools-1.8.0.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /tmp/tlc-6229688626770121546/TLC.tla (jar:file:/home/yawd/.cache/specular-lite/tla2tools-1.8.0.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /tmp/tlc-6229688626770121546/TLCExt.tla (jar:file:/home/yawd/.cache/specular-lite/tla2tools-1.8.0.jar!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file /tmp/tlc-6229688626770121546/Json.tla (jar:file:/home/yawd/.cache/specular-lite/tla2tools-1.8.0.jar!/tla2sany/StandardModules/Json.tla)
+Parsing file /tmp/tlc-6229688626770121546/Integers.tla (jar:file:/home/yawd/.cache/specular-lite/tla2tools-1.8.0.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module Json
+Semantic processing of module _JsonTrace
+Semantic processing of module _TLCTrace
+Semantic processing of module ReleaseHandshake
+Linting of module TLCExt
+Linting of module Json
+Linting of module _JsonTrace
+Linting of module _TLCTrace
+Linting of module ReleaseHandshake
+line 22, col 39 to line 22, col 42 of module ReleaseHandshake
+
+The field name "base" in the record constructor is identical to the existing definition or declaration
+named base, located at line 12, col 23 to line 12, col 26 of module ReleaseHandshake.
+The field in the record will not take the value of the base definition or declaration.
+In TLA+, field names in records are strings, regardless of any similarly named declarations or definitions.
+Therefore, DOMAIN [base |-> ...] = {"base"} holds true.
+
+
+
+Starting... (2026-12-23 01:09:40)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-23 01:09:41.
+Error: Invariant NeverSwept is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ tags = {}
+/\ crashes = 0
+/\ c = [ k1 |->
+      [ base |-> FALSE,
+        pins |-> {},
+        pc |-> "main",
+        v |-> 0,
+        prev |->
+            [ done |-> [base |-> FALSE, is |-> FALSE, pins |-> {}],
+              prep |-> [base |-> FALSE, is |-> FALSE, pins |-> {}] ],
+        loops |-> 0 ] ]
+/\ f = <<>>
+/\ rel = [ done |-> [base |-> FALSE, is |-> FALSE, pins |-> {}],
+  prep |-> [base |-> FALSE, is |-> FALSE, pins |-> {}] ]
+/\ m = [m1 |-> "start"]
+/\ mainV = 1
+/\ base = FALSE
+/\ file = TRUE
+
+State 2: <CMain("k1") line 54, col 5 to line 57, col 64 of module ReleaseHandshake>
+/\ tags = {}
+/\ crashes = 0
+/\ c = [ k1 |->
+      [ base |-> FALSE,
+        pins |-> {},
+        pc |-> "tags",
+        v |-> 1,
+        prev |->
+            [ done |-> [base |-> FALSE, is |-> FALSE, pins |-> {}],
+              prep |-> [base |-> FALSE, is |-> FALSE, pins |-> {}] ],
+        loops |-> 1 ] ]
+/\ f = <<>>
+/\ rel = [ done |-> [base |-> FALSE, is |-> FALSE, pins |-> {}],
+  prep |-> [base |-> FALSE, is |-> FALSE, pins |-> {}] ]
+/\ m = [m1 |-> "start"]
+/\ mainV = 1
+/\ base = FALSE
+/\ file = TRUE
+
+State 3: <CTags("k1") line 59, col 5 to line 63, col 64 of module ReleaseHandshake>
+/\ tags = {}
+/\ crashes = 0
+/\ c = [ k1 |->
+      [ base |-> FALSE,
+        pins |-> {},
+        pc |-> "recheck",
+        v |-> 1,
+        prev |->
+            [ done |-> [base |-> FALSE, is |-> FALSE, pins |-> {}],
+              prep |-> [base |-> FALSE, is |-> FALSE, pins |-> {}] ],
+        loops |-> 1 ] ]
+/\ f = <<>>
+/\ rel = [ done |-> [base |-> FALSE, is |-> FALSE, pins |-> {}],
+  prep |-> [base |-> FALSE, is |-> FALSE, pins |-> {}] ]
+/\ m = [m1 |-> "start"]
+/\ mainV = 1
+/\ base = FALSE
+/\ file = TRUE
+
+State 4: <CRecheck("k1") line 65, col 5 to line 67, col 64 of module ReleaseHandshake>
+/\ tags = {}
+/\ crashes = 0
+/\ c = [ k1 |->
+      [ base |-> FALSE,
+        pins |-> {},
+        pc |-> "publish",
+        v |-> 1,
+        prev |->
+            [ done |-> [base |-> FALSE, is |-> FALSE, pins |-> {}],
+              prep |-> [base |-> FALSE, is |-> FALSE, pins |-> {}] ],
+        loops |-> 1 ] ]
+/\ f = <<>>
+/\ rel = [ done |-> [base |-> FALSE, is |-> FALSE, pins |-> {}],
+  prep |-> [base |-> FALSE, is |-> FALSE, pins |-> {}] ]
+/\ m = [m1 |-> "start"]
+/\ mainV = 1
+/\ base = FALSE
+/\ file = TRUE
+
+State 5: <CPublish("k1") line 69, col 5 to line 81, col 52 of module ReleaseHandshake>
+/\ tags = {}
+/\ crashes = 0
+/\ c = [ k1 |->
+      [ base |-> FALSE,
+        pins |-> {},
+        pc |-> "main",
+        v |-> 1,
+        prev |->
+            [ done |-> [base |-> FALSE, is |-> FALSE, pins |-> {}],
+              prep |-> [base |-> FALSE, is |-> FALSE, pins |-> {}] ],
+        loops |-> 1 ] ]
+/\ f = <<>>
+/\ rel = [ done |-> [base |-> FALSE, is |-> FALSE, pins |-> {}],
+  prep |-> [base |-> FALSE, is |-> TRUE, pins |-> {}] ]
+/\ m = [m1 |-> "start"]
+/\ mainV = 2
+/\ base = FALSE
+/\ file = TRUE
+
+State 6: <CMain("k1") line 54, col 5 to line 57, col 64 of module ReleaseHandshake>
+/\ tags = {}
+/\ crashes = 0
+/\ c = [ k1 |->
+      [ base |-> FALSE,
+        pins |-> {},
+        pc |-> "tags",
+        v |-> 2,
+        prev |->
+            [ done |-> [base |-> FALSE, is |-> FALSE, pins |-> {}],
+              prep |-> [base |-> FALSE, is |-> TRUE, pins |-> {}] ],
+        loops |-> 2 ] ]
+/\ f = <<>>
+/\ rel = [ done |-> [base |-> FALSE, is |-> FALSE, pins |-> {}],
+  prep |-> [base |-> FALSE, is |-> TRUE, pins |-> {}] ]
+/\ m = [m1 |-> "start"]
+/\ mainV = 2
+/\ base = FALSE
+/\ file = TRUE
+
+State 7: <CTags("k1") line 59, col 5 to line 63, col 64 of module ReleaseHandshake>
+/\ tags = {}
+/\ crashes = 0
+/\ c = [ k1 |->
+      [ base |-> FALSE,
+        pins |-> {},
+        pc |-> "recheck",
+        v |-> 2,
+        prev |->
+            [ done |-> [base |-> FALSE, is |-> FALSE, pins |-> {}],
+              prep |-> [base |-> FALSE, is |-> TRUE, pins |-> {}] ],
+        loops |-> 2 ] ]
+/\ f = <<>>
+/\ rel = [ done |-> [base |-> FALSE, is |-> FALSE, pins |-> {}],
+  prep |-> [base |-> FALSE, is |-> TRUE, pins |-> {}] ]
+/\ m = [m1 |-> "start"]
+/\ mainV = 2
+/\ base = FALSE
+/\ file = TRUE
+
+State 8: <CRecheck("k1") line 65, col 5 to line 67, col 64 of module ReleaseHandshake>
+/\ tags = {}
+/\ crashes = 0
+/\ c = [ k1 |->
+      [ base |-> FALSE,
+        pins |-> {},
+        pc |-> "publish",
+        v |-> 2,
+        prev |->
+            [ done |-> [base |-> FALSE, is |-> FALSE, pins |-> {}],
+              prep |-> [base |-> FALSE, is |-> TRUE, pins |-> {}] ],
+        loops |-> 2 ] ]
+/\ f = <<>>
+/\ rel = [ done |-> [base |-> FALSE, is |-> FALSE, pins |-> {}],
+  prep |-> [base |-> FALSE, is |-> TRUE, pins |-> {}] ]
+/\ m = [m1 |-> "start"]
+/\ mainV = 2
+/\ base = FALSE
+/\ file = TRUE
+
+State 9: <CPublish("k1") line 69, col 5 to line 81, col 52 of module ReleaseHandshake>
+/\ tags = {}
+/\ crashes = 0
+/\ c = [ k1 |->
+      [ base |-> FALSE,
+        pins |-> {},
+        pc |-> "sweep",
+        v |-> 2,
+        prev |->
+            [ done |-> [base |-> FALSE, is |-> FALSE, pins |-> {}],
+              prep |-> [base |-> FALSE, is |-> TRUE, pins |-> {}] ],
+        loops |-> 2 ] ]
+/\ f = <<>>
+/\ rel = [ done |-> [base |-> FALSE, is |-> TRUE, pins |-> {}],
+  prep |-> [base |-> FALSE, is |-> FALSE, pins |-> {}] ]
+/\ m = [m1 |-> "start"]
+/\ mainV = 3
+/\ base = FALSE
+/\ file = TRUE
+
+State 10: <CSweep("k1") line 83, col 5 to line 86, col 58 of module ReleaseHandshake>
+/\ tags = {}
+/\ crashes = 0
+/\ c = [ k1 |->
+      [ base |-> FALSE,
+        pins |-> {},
+        pc |-> "main",
+        v |-> 2,
+        prev |->
+            [ done |-> [base |-> FALSE, is |-> FALSE, pins |-> {}],
+              prep |-> [base |-> FALSE, is |-> TRUE, pins |-> {}] ],
+        loops |-> 2 ] ]
+/\ f = <<>>
+/\ rel = [ done |-> [base |-> FALSE, is |-> TRUE, pins |-> {}],
+  prep |-> [base |-> FALSE, is |-> FALSE, pins |-> {}] ]
+/\ m = [m1 |-> "start"]
+/\ mainV = 3
+/\ base = FALSE
+/\ file = FALSE
+
+"CounterExample written: /home/yawd/Projects/omnigraph/ephyra-harness/specular/output/Release_reach_sweep.log.trace.json"
+112 states generated, 75 distinct states found, 7 states left on queue.
+The depth of the complete state graph search is 13.
+Finished in 03s at (2026-12-23 01:09:42)
+Trace exploration spec path: ./ReleaseHandshake_TTrace_1797998978.tla

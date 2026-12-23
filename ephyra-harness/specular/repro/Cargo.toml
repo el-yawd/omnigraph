@@ -1,0 +1,25 @@
+[package]
+name = "omnigraph-specular-repro"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# Standalone: not a member of the Omnigraph workspace. Builds the unmodified clone at
+# ../../../../omnigraph-specular-src with the engine's own `failpoints` feature.
+[workspace]
+
+[dependencies]
+omnigraph-engine = { path = "../../../../omnigraph-specular-src/crates/omnigraph", features = ["failpoints"] }
+omnigraph-compiler = { path = "../../../../omnigraph-specular-src/crates/omnigraph-compiler" }
+
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+# Match the workspace profile so its compiled dependencies are reused; keep the engine crates
+# unoptimized, since this machine has 11 GB of RAM.
+[profile.dev]
+debug = 0
+[profile.dev.package."*"]
+opt-level = 2

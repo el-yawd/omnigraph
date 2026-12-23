@@ -1,0 +1,9 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+   Compiling omnigraph-specular-repro v0.0.0 (/home/yawd/Projects/omnigraph/ephyra-harness/specular/repro)
+    Finished `test` profile [unoptimized] target(s) in 22.09s
+  Executable tests/held_hint.rs (/home/yawd/Projects/omnigraph/target/debug/deps/held_hint-d3a0c91eb0f304d5)
+  Executable tests/s1.rs (/home/yawd/Projects/omnigraph/target/debug/deps/s1-ecec45b38572e1ab)
+  Executable tests/s2.rs (/home/yawd/Projects/omnigraph/target/debug/deps/s2-c9a0ee2aded274ba)
+exit 0

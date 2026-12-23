@@ -1,0 +1,19 @@
+
+running 1 test
+commit list: hb1.01MAH3QSKZVPX9P984CGZ7DCVH.1.01MAH3QSKZVPX9P984CGZ7DCVH -> hb1.01MAH3QSKZVPX9P984CGZ7DCVH.2.01MAH3QSPY438MZEFBY1RBMZ4D
+read after that list: [{"p.name":"alice"}]
+read after the answer: [{"p.name":"alice"},{"p.name":"bob"}]
+
+thread 'a_read_never_goes_back_behind_a_commit_already_shown' (1115512) panicked at tests/held_hint.rs:216:5:
+read:2: the read went back behind a listed commit
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test a_read_never_goes_back_behind_a_commit_already_shown ... FAILED
+
+failures:
+
+failures:
+    a_read_never_goes_back_behind_a_commit_already_shown
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.56s
+
+exit 101

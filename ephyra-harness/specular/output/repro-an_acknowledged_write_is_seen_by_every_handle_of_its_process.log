@@ -1,0 +1,19 @@
+
+running 1 test
+reader, at the retired row: [{"p.name":"alice"}]
+second write: injected failpoint triggered: publish.pre_merge
+reader, after bob was acknowledged and the delete settled: [{"p.name":"alice"}]
+
+thread 'an_acknowledged_write_is_seen_by_every_handle_of_its_process' (1115511) panicked at tests/held_hint.rs:172:5:
+read:2: an acknowledged write is missing from a later read
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test an_acknowledged_write_is_seen_by_every_handle_of_its_process ... FAILED
+
+failures:
+
+failures:
+    an_acknowledged_write_is_seen_by_every_handle_of_its_process
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.64s
+
+exit 101

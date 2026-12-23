@@ -1,0 +1,42 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Warning: Please run the Java VM, which executes TLC with a throughput optimized garbage collector, by passing the "-XX:+UseParallelGC" property.
+(Use the -nowarning option to disable this warning.)
+Running breadth-first search Model-Checking with fp 114 and seed -163538955665950050 with 2 workers on 12 cores with 1500MB heap and 64MB offheap memory [pid: 1025615] (Linux 7.3.9-1-cachyos amd64, Oracle Corporation 26.0.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file /home/yawd/Projects/omnigraph/ephyra-harness/specular/model/Lease.tla
+Parsing file /tmp/tlc-9629189851370128523/Naturals.tla (jar:file:/home/yawd/.cache/specular-lite/tla2tools-1.8.0.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-9629189851370128523/_JsonTrace.tla (jar:file:/home/yawd/.cache/specular-lite/tla2tools-1.8.0.jar!/tla2sany/StandardModules/_JsonTrace.tla)
+Parsing file /tmp/tlc-9629189851370128523/_TLCTrace.tla (jar:file:/home/yawd/.cache/specular-lite/tla2tools-1.8.0.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file /tmp/tlc-9629189851370128523/TLC.tla (jar:file:/home/yawd/.cache/specular-lite/tla2tools-1.8.0.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /tmp/tlc-9629189851370128523/TLCExt.tla (jar:file:/home/yawd/.cache/specular-lite/tla2tools-1.8.0.jar!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file /tmp/tlc-9629189851370128523/Json.tla (jar:file:/home/yawd/.cache/specular-lite/tla2tools-1.8.0.jar!/tla2sany/StandardModules/Json.tla)
+Parsing file /tmp/tlc-9629189851370128523/Sequences.tla (jar:file:/home/yawd/.cache/specular-lite/tla2tools-1.8.0.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /tmp/tlc-9629189851370128523/FiniteSets.tla (jar:file:/home/yawd/.cache/specular-lite/tla2tools-1.8.0.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-9629189851370128523/Integers.tla (jar:file:/home/yawd/.cache/specular-lite/tla2tools-1.8.0.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module Json
+Semantic processing of module _JsonTrace
+Semantic processing of module _TLCTrace
+Semantic processing of module Lease
+Linting of module TLCExt
+Linting of module Json
+Linting of module _JsonTrace
+Linting of module _TLCTrace
+Linting of module Lease
+Starting... (2026-12-23 01:16:38)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-23 01:16:39.
+Progress(19) at 2026-12-23 01:16:42: 599,027 states generated (599,027 s/min), 232,534 distinct states found (232,534 ds/min), 71,243 states left on queue.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 1.9E-6
+  based on the actual fingerprints:  val = 2.7E-6
+12526049 states generated, 4195621 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 48.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 5 and the 95th percentile is 3).
+Finished in 40s at (2026-12-23 01:17:18)

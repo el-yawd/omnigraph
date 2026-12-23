@@ -1,0 +1,24 @@
+{
+  "command": [
+    "/home/yawd/.local/share/mise/installs/java/26.0.1/bin/java",
+    "-Xmx600m",
+    "-cp",
+    "/home/yawd/.cache/specular-lite/tla2tools-1.8.0.jar:/home/yawd/.cache/specular-lite/CommunityModules-202505152026.jar",
+    "tlc2.TLC",
+    "-workers",
+    "1",
+    "-dumptrace",
+    "json",
+    "/home/yawd/Projects/omnigraph/ephyra-harness/specular/output/Lease_control_short_silence.log.trace.json",
+    "-config",
+    "Lease_control_short_silence.cfg",
+    "-metadir",
+    "../output/states-Lease_control_short_silence",
+    "Lease.tla"
+  ],
+  "cwd": "/home/yawd/Projects/omnigraph/ephyra-harness/specular/model",
+  "started_at": "2026-12-23T04:15:30.683851+00:00",
+  "pid": 1025121,
+  "exit_code": 12,
+  "finished_at": "2026-12-23T04:15:33.991648+00:00"
+}

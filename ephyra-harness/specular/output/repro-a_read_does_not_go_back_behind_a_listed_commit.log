@@ -1,0 +1,19 @@
+
+running 1 test
+commits listed: 1, then 2
+read after that list:         []
+read after the write answers: [{"p.name":"bob"}]
+
+thread 'a_read_does_not_go_back_behind_a_listed_commit' (1115439) panicked at tests/s2.rs:56:5:
+read:2: the read went back behind a listed commit
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test a_read_does_not_go_back_behind_a_listed_commit ... FAILED
+
+failures:
+
+failures:
+    a_read_does_not_go_back_behind_a_listed_commit
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+exit 101

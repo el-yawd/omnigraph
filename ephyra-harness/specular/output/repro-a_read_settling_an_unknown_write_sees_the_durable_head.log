@@ -1,0 +1,21 @@
+
+running 1 test
+write: manifest publish outcome is in doubt: graph commit hb1.01MAH3QSKZMCV1TFK3D6D7S2ZJ.2.01MAH3QSR35GP6YEBX8W0QTBW8 may be durable but it could not be confirmed (injected failpoint triggered: publish.read_back); reopen the graph and look that commit up before retrying a non-idempotent write. original error: injected failpoint triggered: publish.post_merge_pre_ack
+durable head: [{"p.name":"alice"},{"p.name":"bob"}]
+server reads after the delete: ["[{\"p.name\":\"alice\"}]", "[{\"p.name\":\"alice\"}]"]
+
+thread 'a_read_settling_an_unknown_write_sees_the_durable_head' (1115510) panicked at tests/held_hint.rs:141:5:
+assertion `left == right` failed: read:2: the server's reads miss the head
+  left: ["[{\"p.name\":\"alice\"}]", "[{\"p.name\":\"alice\"}]"]
+ right: ["[{\"p.name\":\"alice\"},{\"p.name\":\"bob\"}]", "[{\"p.name\":\"alice\"},{\"p.name\":\"bob\"}]"]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test a_read_settling_an_unknown_write_sees_the_durable_head ... FAILED
+
+failures:
+
+failures:
+    a_read_settling_an_unknown_write_sees_the_durable_head
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.60s
+
+exit 101
